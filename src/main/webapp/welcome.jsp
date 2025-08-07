@@ -5,6 +5,7 @@
 <head>
 <meta charset="UTF-8">
 <title>로그인 성공</title>
+
 </head>
 <body>
 	<%
@@ -16,7 +17,8 @@
 	<h2>로그인 성공</h2>
 	<hr>
 	<h3>[${mid}]님 환영합니다.</h3>
-	<a href="freeboard.do">게시판 바로가기</a>
+	<a href="freeboard.do">게시판 바로가기</a><br><br>
+	<a href="memlist.do">회원 리스트 보기</a><br><br>
 	<hr>
 	<a href="logout.do">로그아웃</a>
 

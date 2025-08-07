@@ -14,6 +14,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import com.ddu.dto.BoardDto;
+import com.ddu.dto.memberDto;
 
 /**
  * Servlet implementation class FrontControler
@@ -87,6 +88,10 @@ public class FrontControler extends HttpServlet {
 		} else if (command.equals("/login.do")) { //login.jsp로 이동
 				viewPage ="login.jsp";
 		} else if (command.equals("/welcome.do")) { //welcome.jsp로 이동
+			/*
+			 * session = request.getSession(); request.setAttribute("mid",(String)
+			 * session.getAttribute("sid"));
+			 자바 스크립트 뒤로가기 하면 필요없음 */
 			viewPage ="welcome.jsp";
 		} else if (command.equals("/logout.do")) {
 			session.invalidate(); // 세션 삭제 -> 로그아웃
@@ -104,6 +109,18 @@ public class FrontControler extends HttpServlet {
 			request.setAttribute("boardList", boardList); // request 객체에 게시판 목록 싣기
 			
 			viewPage = "boardList.jsp";
+		} else if (command.equals("/memlist.do")) {
+			List<memberDto> memberList = new ArrayList<memberDto>();
+			
+			memberList.add(new memberDto("tiger", "홍길동", 17, "2025-03-01"));
+			memberList.add(new memberDto("lion", "김유신", 19, "2025-04-09"));
+			memberList.add(new memberDto("cat", "이순신", 21, "2025-04-11"));
+			memberList.add(new memberDto("dog", "강감찬", 27, "2025-05-05"));
+			memberList.add(new memberDto("redtiger", "이몽룡", 31, "2025-06-20"));
+			
+			request.setAttribute("memberList", memberList);
+			
+			viewPage ="memberList.jsp";
 		}
 		
 		// response.sendRedirect(viewPage); 강제 이동 (request 객체 Parameter를 포함하여 갈 수 없음)

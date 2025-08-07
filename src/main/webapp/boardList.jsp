@@ -127,12 +127,15 @@
 					</td>
 					<td>${boardDto.bwriter }</td>
 					<td>${boardDto.bdate }</td>
-				
 				</tr>
 				</tbody>
 			</c:forEach>		
 		</table>
 		
+		<a href="welcome.do">홈으로 돌아가기</a>
+		<!-- 자바 스크립트 뒤로가기 -->
+	<a href="javascript:history.go(-1)">뒤로가기</a>
+	<input type="button" value="뒤로가기" onclick="javascript:history.go(-1)">
 			
 		
 </body>
