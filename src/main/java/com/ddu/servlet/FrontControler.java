@@ -99,7 +99,7 @@ public class FrontControler extends HttpServlet {
 			boardList.add(new BoardDto("처음뵙겠습니다.","이순신", "250803"));
 			boardList.add(new BoardDto("안녕하세요. 오늘 날씨가 너무 덥죠","김유신", "250803"));
 			boardList.add(new BoardDto("벌써 25년이 끝나가네요.","홍길동", "250805"));
-			boardList.add(new BoardDto("프론트 컨트롤러 패턴 연습입니다.","강감찬", "250807"));
+			boardList.add(new BoardDto("프론트 컨트롤러 패턴 연습입니다.프론트 컨트롤러 패턴 연습입니다.프론트 컨트롤러 패턴 연습입니다.프론트 컨트롤러 패턴 연습입니다.프론트 컨트롤러 패턴 연습입니다.프론트 컨트롤러 패턴 연습입니다.","강감찬", "250807"));
 			
 			request.setAttribute("boardList", boardList); // request 객체에 게시판 목록 싣기
 			
