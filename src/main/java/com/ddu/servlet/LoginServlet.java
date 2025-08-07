@@ -12,7 +12,7 @@ import java.io.IOException;
 /**
  * Servlet implementation class LoginServlet
  */
-@WebServlet("/loginOk")
+// @WebServlet("/loginOk")
 public class LoginServlet extends HttpServlet {
 	private static final long serialVersionUID = 1L;
        
@@ -28,7 +28,7 @@ public class LoginServlet extends HttpServlet {
 	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
 	 */
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		// System.out.println("로그인 호출!");
+		System.out.println(".do 호출!!");
 		String mid = request.getParameter("mid");
 		// System.out.println("login.jsp에서 넘겨받은  mid 값 + " + mid);
 		String mpw = request.getParameter("mpw");
@@ -54,7 +54,8 @@ public class LoginServlet extends HttpServlet {
 	 */
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		// TODO Auto-generated method stub
-		doGet(request, response);
+		System.out.println("POST 방식으로 받음");
+		doGet(request, response); // post 로 받아도 get 이 같은 조건문으로 처리 
 	}
 
 }
